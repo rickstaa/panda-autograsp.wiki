@@ -1,1 +1,1 @@
-[![panda_autograsp docs](https://pbs.twimg.com/profile_images/525686734760067072/OhsWgbsr.png)](https://rickstaa.github.io/panda_autograsp/)
+[![panda_autograsp docs](https://i2.wp.com/blog.fossasia.org/wp-content/uploads/2017/07/sphinxdoc-450.png?fit=800%2C800&ssl=1)](https://rickstaa.github.io/panda_autograsp/)
