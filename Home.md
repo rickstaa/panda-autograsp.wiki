@@ -1,3 +1,3 @@
 Welcome to the panda_autograsp wiki! This wiki only contains some frequently asked questions and some examples. [The documentation](https://rickstaa.github.io/panda_autograsp/) for this package was generated using [sphinx](http://www.sphinx-doc.org/en/master/) and the [read the docs](https://docs.readthedocs.io/en/stable/) theme.
 
-[![panda_autograsp docs](https://raw.githubusercontent.com/rickstaa/panda_autograsp/kinetic-devel/media/rtd_logo.png)](https://rickstaa.github.io/panda_autograsp/)
+[![panda_autograsp docs](https://pbs.twimg.com/profile_images/525686734760067072/OhsWgbsr.png)](https://rickstaa.github.io/panda_autograsp/)
