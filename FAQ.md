@@ -1,0 +1,1 @@
+This page is used to display the most frequently used questions.
