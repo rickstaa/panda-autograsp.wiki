@@ -1,0 +1,1 @@
+Welcome to the panda_autograsp wiki! This wiki only contains some frequently asked questions and some examples. The documentation of this package can be found [here](https://rickstaa.github.io/panda_autograsp/).
