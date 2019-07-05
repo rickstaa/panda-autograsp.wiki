@@ -1,3 +1,5 @@
 Welcome to the panda_autograsp wiki! This wiki only contains the [FAQ](https://github.com/rickstaa/panda_autograsp/wiki/FAQ) and some useful [examples](https://github.com/rickstaa/panda_autograsp/wiki/examples). Click the sphinx logo on the right-hand site to access [the documentation](https://rickstaa.github.io/panda_autograsp/) for this package.
 
-[![panda_autograsp docs](https://raw.githubusercontent.com/rickstaa/panda_autograsp/kinetic-devel/docsrc/source/_images/panda_autograsp.svg =250x250)](https://rickstaa.github.io/panda_autograsp/)
+[![panda_autograsp docs]( =250x250)](https://rickstaa.github.io/panda_autograsp/)
+
+<img src="https://raw.githubusercontent.com/rickstaa/panda_autograsp/kinetic-devel/docsrc/source/_images/panda_autograsp.svg" alt="panda_autograsp_logo" width="250" height="250">
