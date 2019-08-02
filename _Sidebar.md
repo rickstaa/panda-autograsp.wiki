@@ -1,1 +1,1 @@
-[[docsrc/source/_images/docs_button.svg]]
+![docs_button](docsrc/source/_images/docs_button.svg)
