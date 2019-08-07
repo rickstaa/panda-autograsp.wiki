@@ -1,1 +1,0 @@
-This page is used to depict some examples.
